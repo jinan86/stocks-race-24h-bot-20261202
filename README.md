@@ -1,8 +1,8 @@
 # Stocks Race 24h Bot
 
-[![make.fun](https://make.fun/api/badge/competition/stocks-race-24h-20261202-0400)](https://make.fun/c/stocks-race-24h-20261202-0400)
-[![Rank](https://make.fun/badge/stocks-race-24h-20261202-0400/jinan86/stocks-race-24h-bot-20261202/rank.svg)](https://make.fun/c/stocks-race-24h-20261202-0400)
-[![Reward](https://make.fun/badge/stocks-race-24h-20261202-0400/jinan86/stocks-race-24h-bot-20261202/reward.svg)](https://make.fun/c/stocks-race-24h-20261202-0400)
+[![make.fun · stocks-race-24h-20261202-0400](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![rank](https://make.fun/badge/stocks-race-24h-20261202-0400/jinan86/stocks-race-24h-bot-20261202/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![reward](https://make.fun/badge/stocks-race-24h-20261202-0400/jinan86/stocks-race-24h-bot-20261202/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
 
 A trading bot for the [Race a tokenized stock trading bot live for 24 hours](https://make.fun/c/stocks-race-24h-20261202-0400)
 competition on make.fun. It trades four tokenized US stocks and ETFs
